@@ -123,6 +123,7 @@ The full list with the exact hypotheses is in `docs/PROOF-OBLIGATIONS.md`.
 | `docs/BENCHMARKS.md`, `docs/SEPARATE-MACHINES.md` | Measurements on one machine, and the procedure for separate machines |
 | `docs/VALIDATION-PLAN.md`, `ROADMAP.md` | What is still needed, and the next steps |
 | `docs/DEPENDENCIES.md`, `docs/paper/preprint.md` | Dependencies and licenses; a preprint draft, not submitted |
+| `docs/P-System2-explanation.pdf` | A detailed explanation in one PDF (20 pages): model, nodes, protocol, the Lean proofs and how the node calls them, tests, limits |
 
 ## License
 
