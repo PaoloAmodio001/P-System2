@@ -2,6 +2,8 @@
 
 Version 1.0.0.
 
+**A detailed explanation in one PDF: [P-System2-explanation.pdf](P-System2-explanation.pdf)** (20 pages: model, nodes, protocol, the Lean proofs and how the node calls them, tests, limits).
+
 A registry of single-owner state. Each account has one owner, who orders their own operations with nonces. A fixed
 committee of `n = 3f+1` validators decides, for each `(sender, nonce)`, which version runs. An honest validator votes for the
 first version it sees; with the votes of all `n` that version is decided at once. When the sender signed two versions and
@@ -123,7 +125,7 @@ The full list with the exact hypotheses is in `docs/PROOF-OBLIGATIONS.md`.
 | `docs/BENCHMARKS.md`, `docs/SEPARATE-MACHINES.md` | Measurements on one machine, and the procedure for separate machines |
 | `docs/VALIDATION-PLAN.md`, `ROADMAP.md` | What is still needed, and the next steps |
 | `docs/DEPENDENCIES.md`, `docs/paper/preprint.md` | Dependencies and licenses; a preprint draft, not submitted |
-| `docs/P-System2-explanation.pdf` | A detailed explanation in one PDF (20 pages): model, nodes, protocol, the Lean proofs and how the node calls them, tests, limits |
+| `P-System2-explanation.pdf` | A detailed explanation in one PDF (20 pages): model, nodes, protocol, the Lean proofs and how the node calls them, tests, limits |
 
 ## License
 
