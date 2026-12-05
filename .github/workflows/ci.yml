@@ -4,9 +4,18 @@
 # nothing that the tests and the proofs do not say themselves.
 name: CI
 
+# A change that touches only documents (Markdown and PDF) does not run this workflow: it cannot
+# change what the tests and the proofs say. docs.yml checks those changes instead. A change that
+# touches any other file, together with documents or not, runs the whole of this workflow.
 on:
   push:
+    paths-ignore:
+      - "**.md"
+      - "**.pdf"
   pull_request:
+    paths-ignore:
+      - "**.md"
+      - "**.pdf"
 
 permissions:
   contents: read
